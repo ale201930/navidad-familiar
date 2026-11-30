@@ -1,0 +1,77 @@
+{
+  "isDrawn": true,
+  "drawnAt": "2026-11-30T01:01:25.346Z",
+  "participants": [
+    {
+      "id": "zoraida",
+      "name": "Zoraida",
+      "phone": "04243785556",
+      "pin": "1589",
+      "targetId": "ismer",
+      "hasEntered": false,
+      "discovered": false,
+      "preferences": {
+        "snack": "Dulces tradicionales, chocolates y galletas navideñas 🍪",
+        "colorOrSize": "Rojo vino o dorado ✨",
+        "smileWish": "Una carta bonita o un adorno especial para la casa ❤️"
+      }
+    },
+    {
+      "id": "alexander",
+      "name": "Alexander",
+      "phone": "04125984615",
+      "pin": "6481",
+      "targetId": "adrianj",
+      "hasEntered": false,
+      "discovered": false,
+      "preferences": {
+        "snack": "Snacks salados o frutos secos 🥜",
+        "colorOrSize": "Azul marino o verde pino",
+        "smileWish": "Cualquier detalle con cariño para disfrutar en familia ☕"
+      }
+    },
+    {
+      "id": "adrian",
+      "name": "Adrian",
+      "phone": "04161498620",
+      "pin": "6194",
+      "targetId": "alexander",
+      "hasEntered": false,
+      "discovered": false,
+      "preferences": {
+        "snack": "Chocolates con leche o papitas 🍫",
+        "colorOrSize": "Negro o blanco",
+        "smileWish": "Algo divertido o útil para el día a día 🎮"
+      }
+    },
+    {
+      "id": "adrianj",
+      "name": "AdrianJ",
+      "phone": "04243350027",
+      "pin": "5980",
+      "targetId": "zoraida",
+      "hasEntered": false,
+      "discovered": false,
+      "preferences": {
+        "snack": "Chucherías variadas o gomitas 🍬",
+        "colorOrSize": "Colores oscuros",
+        "smileWish": "Cualquier sorpresa creativa de $1 😂"
+      }
+    },
+    {
+      "id": "ismer",
+      "name": "Ismer",
+      "phone": "04244444364",
+      "pin": "9330",
+      "targetId": "adrian",
+      "hasEntered": false,
+      "discovered": false,
+      "preferences": {
+        "snack": "Postres ricos o café especial ☕",
+        "colorOrSize": "Rosa suave o beige",
+        "smileWish": "Un detalle bonito y significativo para recordar este día 🌸"
+      }
+    }
+  ],
+  "clues": []
+}

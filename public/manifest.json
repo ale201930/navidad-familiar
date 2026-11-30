@@ -1,0 +1,16 @@
+{
+  "name": "Intercambio Navideño Familiar",
+  "short_name": "Navidad Familiar",
+  "description": "Juego del Amigo Secreto Familiar 2026",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07130e",
+  "theme_color": "#0a1d16",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
