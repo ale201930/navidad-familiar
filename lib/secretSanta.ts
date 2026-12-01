@@ -65,6 +65,18 @@ export function generateSingleCycleDraw(participants: Participant[]): Participan
   return participants.map((p) => updatedMap.get(p.id)!);
 }
 
+export function formatPhoneForWhatsApp(phone: string): string {
+  let clean = (phone || '').replace(/\D/g, '');
+  if (!clean) return '';
+  // Convert Venezuelan numbers starting with 0 (e.g. 0424, 0412, 0414, 0416, 0426) to 58...
+  if (clean.startsWith('0')) {
+    clean = '58' + clean.slice(1);
+  } else if (clean.length === 10 && clean.startsWith('4')) {
+    clean = '58' + clean;
+  }
+  return clean;
+}
+
 /**
  * Builds WhatsApp share link with warm holiday message and user's private PIN
  */
@@ -72,7 +84,7 @@ export function buildWhatsAppLink(
   participant: Participant,
   appUrl: string = 'http://localhost:3000'
 ): string {
-  const cleanPhone = (participant.phone || '').replace(/\D/g, '');
+  const cleanPhone = formatPhoneForWhatsApp(participant.phone);
 
   const message = `🎄 *¡Hola ${participant.name}!* ✨\n\n` +
     `Ya se realizó el sorteo de nuestro *Intercambio Navideño Familiar* 🎁.\n\n` +
